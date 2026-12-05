@@ -1,0 +1,15 @@
+/* Scoped Agent8 gallery styles; leave shared website styles untouched. */
+.agent8-intro { padding-bottom: 36px; }
+.agent8-intro h1 { font-size: clamp(2.5rem, 6vw, 4.25rem); margin-bottom: 1rem; }
+.agent8-intro p:not(.kicker) { max-width: 680px; margin-bottom: 1rem; }
+.agent8-lead { font-size: 1.25rem; color: var(--text); }
+.agent8-links a { color: #22d3ee; text-decoration: underline; text-underline-offset: 0.2em; }
+.agent8-heroes { padding-top: 24px; }
+.agent8-note { color: var(--muted); max-width: 680px; margin-bottom: 24px; }
+.agent8-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.agent8-gallery figure { overflow: hidden; margin: 0; background: #000; border: 1px solid var(--border); border-radius: var(--radius-lg); }
+.agent8-gallery a { display: block; }
+.agent8-gallery img { display: block; width: 100%; height: auto; }
+.agent8-gallery figcaption { padding: 12px 16px; text-align: center; color: var(--text); }
+.agent8-gallery a:focus-visible { outline: 3px solid #22d3ee; outline-offset: -3px; }
+@media (max-width: 640px) { .agent8-gallery { grid-template-columns: 1fr; gap: 16px; } }
